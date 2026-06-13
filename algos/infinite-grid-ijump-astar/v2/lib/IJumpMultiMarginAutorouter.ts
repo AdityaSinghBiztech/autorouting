@@ -84,7 +84,7 @@ export class IJumpMultiMarginAutorouter extends GeneralizedAstarAutorouter {
         } else if (
           dir.dx === forwardDir.dx &&
           dir.dy === forwardDir.dy &&
-          node.parent?.obstacleHit
+          node.obstacleHit
         ) {
           return false
         }

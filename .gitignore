@@ -190,3 +190,7 @@ yalc.lock
 
 test.json
 .repl_history
+
+# Local cache directories
+.home
+.node-gyp
